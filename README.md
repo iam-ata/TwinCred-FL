@@ -124,9 +124,23 @@ python scripts/aggregate_results.py --runs-dir runs/v2_refined --reports-dir rep
 
 ## 5. Citation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25449560.svg)](https://doi.org/10.5281/zenodo.25449560)
+
 Citation metadata are provided in [`CITATION.cff`](CITATION.cff) (exposed through GitHub's **Cite this repository** panel) and [`.zenodo.json`](.zenodo.json) for Zenodo archiving.
 
 - **Repository**: <https://github.com/iam-ata/TwinCred-FL>
+- **Archived Release (`v1.0.0`) DOI**: [`10.5281/zenodo.25449560`](https://doi.org/10.5281/zenodo.25449560)
+- **Concept DOI (all versions)**: [`10.5281/zenodo.25449559`](https://doi.org/10.5281/zenodo.25449559)
 - **License**: See [`LICENSE`](LICENSE) (all rights reserved; viewable for research transparency, verification, and scholarly citation).
 
-Once the Zenodo-archived release (`v1.0.0`) is published, its DOI will be added here and in `CITATION.cff`.
+```bibtex
+@software{derakhshanfard2026twincredfl,
+  author       = {Derakhshanfard, Nahideh and Mohammadi, Ata},
+  title        = {TwinCred-FL: Digital Twin-Guided, Credibility-Aware Federated Learning for Cloud-IoT Intrusion Detection},
+  year         = {2026},
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25449560},
+  url          = {https://doi.org/10.5281/zenodo.25449560}
+}
+```

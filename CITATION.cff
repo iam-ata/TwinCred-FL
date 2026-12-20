@@ -4,6 +4,14 @@ type: software
 title: "TwinCred-FL: Digital Twin-Guided, Credibility-Aware Federated Learning for Cloud-IoT Intrusion Detection"
 version: 1.0.0
 date-released: 2026-12-20
+doi: "10.5281/zenodo.25449560"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25449560"
+    description: "Zenodo archive for release v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25449559"
+    description: "Zenodo concept DOI for all versions"
 repository-code: "https://github.com/iam-ata/TwinCred-FL"
 abstract: >-
   Research implementation of TwinCred-FL, a federated intrusion-detection
