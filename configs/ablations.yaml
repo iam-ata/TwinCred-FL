@@ -1,0 +1,38 @@
+# Internal Mechanism Ablations (A1-A6) matching Table tab:ablations_plan
+ablations:
+  A1:
+    name: "NoHistoricalInnovation"
+    controlled_change: "Replace client-specific innovation with neutral prior"
+    flags:
+      neutral_prior: true
+
+  A2:
+    name: "EqualAcceptedWeights"
+    controlled_change: "Equal weight among accepted updates"
+    flags:
+      equal_weights: true
+
+  A3:
+    name: "NoAggregateGuard"
+    controlled_change: "Disable independent aggregate guard"
+    flags:
+      disable_guard: true
+
+  A4:
+    name: "FrozenHistoryWarmup"
+    controlled_change: "Freeze effect histories after verified warm-up"
+    flags:
+      frozen_history: true
+
+  A5:
+    name: "ReferenceSizeVariation"
+    controlled_change: "Vary probe/guard reference size"
+    variations:
+      - probe_guard_samples: 32
+      - probe_guard_samples: 128
+
+  A6:
+    name: "NoClassBalancedProbes"
+    controlled_change: "Remove class-balanced probe scoring"
+    flags:
+      class_balanced_probes: false

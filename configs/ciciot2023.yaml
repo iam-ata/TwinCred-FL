@@ -1,0 +1,22 @@
+# CICIoT2023 Dataset Configuration
+dataset:
+  name: "CICIoT2023"
+  kaggle_slug: "akashdogra/ciciot23csv"
+  raw_dir: "data/raw/ciciot2023"
+  num_classes: 8
+  benign_class_name: "BenignTraffic"
+  benign_class_idx: 0
+  input_features_count: 46
+  target_column: "label"
+
+split_ratios:
+  train: 0.65
+  development: 0.20
+  test: 0.15
+
+calibration:
+  clipping_bound_B: 5.0
+  tau_R: 0.50
+  tau_H: 0.20
+  b_avg: 0.05
+  b_c_uniform: 0.10

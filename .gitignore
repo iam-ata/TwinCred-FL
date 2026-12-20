@@ -1,0 +1,51 @@
+# Strict whitelist so only the clean TwinCred-FL codebase is committed
+*
+
+# Root metadata and project files
+!.gitignore
+!LICENSE
+!CITATION.cff
+!.zenodo.json
+!pyproject.toml
+!README.md
+
+# Configs
+!configs/
+!configs/**
+
+# Source package
+!src/
+!src/**
+
+# Test suite
+!tests/
+!tests/**
+
+# Clean research and verification scripts
+!scripts/
+!scripts/aggregate_results.py
+!scripts/audit_data.py
+!scripts/build_splits.py
+!scripts/calibrate.py
+!scripts/diagnose_risk_credibility.py
+!scripts/generate_unified_report.py
+!scripts/inspect_results.py
+!scripts/merge_and_analyze_all.py
+!scripts/run_ablations.py
+!scripts/run_baseline.py
+!scripts/run_clean_pilot.py
+!scripts/run_matrix.py
+!scripts/run_single.py
+!scripts/run_twincred.py
+!scripts/smoke_baselines.py
+!scripts/verify_matrix.py
+!scripts/verify_outputs.py
+!scripts/verify_run.py
+
+# Exclude Python caches, test temp dirs, and build artifacts
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+tests/.pytest_tmp/
+*.egg-info/

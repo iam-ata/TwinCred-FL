@@ -1,0 +1,22 @@
+# Edge-IIoTset Dataset Configuration
+dataset:
+  name: "Edge-IIoTset"
+  kaggle_slug: "mohamedamineferrag/edgeiiotset-cyber-security-dataset-of-iot-iiot"
+  raw_dir: "data/raw/edge_iiotset"
+  num_classes: 15
+  benign_class_name: "Normal"
+  benign_class_idx: 0
+  input_features_count: 61
+  target_column: "Attack_type"
+
+split_ratios:
+  train: 0.65
+  development: 0.20
+  test: 0.15
+
+calibration:
+  clipping_bound_B: 5.0
+  tau_R: 0.50
+  tau_H: 0.20
+  b_avg: 0.05
+  b_c_uniform: 0.10

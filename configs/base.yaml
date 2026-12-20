@@ -1,0 +1,56 @@
+# TwinCred-FL Base Configuration (Prospective Core Configuration Version 1.2)
+federation:
+  num_clients: 10
+  client_scaling_options: [5, 20]
+  participation_rate: 1.0
+  stress_participation_rate: 0.6
+  max_rounds: 100
+  seeds: [7, 11, 17, 23, 31, 37, 41, 43, 47, 53]
+
+local_training:
+  optimizer: "Adam"
+  learning_rate: 0.001
+  batch_size: 128
+  local_epochs: 2
+  reset_optimizer_state_per_round: true
+
+model:
+  architecture: "Compact1DCNN"
+  conv_channels: [32, 64, 128]
+  kernel_size: 3
+  dense_units: 64
+  dropout: 0.2
+  use_batch_norm: false # STRICTLY NO BatchNorm
+
+partitioning:
+  alpha: 0.3
+  contrasts: [0.1, 1.0]
+  iid_contrast: true
+
+server_reference:
+  probe_samples_per_class: 64
+  guard_samples_per_class: 64
+  sensitivity_options: [32, 128]
+
+twin_parameters:
+  n_min: 3
+  warmup_rate_nu: 3.0
+  age_decay_tau_a: 5.0
+  ema_zeta: 0.2
+  initial_credibility: 1.0
+  kappa_min: 0.01
+
+risk_weights:
+  lambda_H: 0.50
+  lambda_I: 0.35
+  lambda_G: 0.15
+
+credibility_dynamics:
+  beta: 0.25
+  gamma: 2.0
+
+guard:
+  backtracking_steps: [1.0, 0.5, 0.25, 0.125]
+  default_b_avg: 0.05
+  default_b_c: 0.10
+  min_eligible_clients: 3

@@ -1,0 +1,21 @@
+# Byzantine & Data Poisoning Attack Scenarios
+scenarios:
+  clean:
+    adversary_fractions: [0.0]
+    attack_type: "None"
+
+  main_adversary:
+    primary_fraction: 0.20 # 2 compromised clients for K=10
+    sensitivity_fractions: [0.10, 0.20, 0.30]
+    attack_types:
+      - name: "SignFlip"
+        scale: 1.5
+
+      - name: "GaussianNoise"
+        noise_ratio: 0.5
+
+      - name: "LabelFlip"
+        flip_ratio: 1.0
+
+      - name: "ModelReplacement"
+        boost_factor: 2.0

@@ -1,0 +1,26 @@
+{
+  "title": "TwinCred-FL: Digital Twin-Guided, Credibility-Aware Federated Learning for Cloud-IoT Intrusion Detection",
+  "description": "Research implementation of TwinCred-FL, a federated intrusion-detection framework that uses a versioned behavioral twin to predict each gateway's classwise loss effect, replays clipped updates on a labeled probe set to screen and weight contributions, and verifies the aggregate on a disjoint guard set before committing model and twin states.",
+  "creators": [
+    {
+      "name": "Derakhshanfard, Nahideh",
+      "affiliation": "Department of Computer Engineering, Ta.C., Islamic Azad University, Tabriz, Iran"
+    },
+    {
+      "name": "Mohammadi, Ata",
+      "affiliation": "Department of Computer Engineering, Ta.C., Islamic Azad University, Tabriz, Iran"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "federated learning",
+    "intrusion detection",
+    "digital twins",
+    "cloud-iot security",
+    "non-iid data",
+    "poisoning attacks"
+  ]
+}
